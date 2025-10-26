@@ -1,0 +1,5 @@
+{
+  "name": "Studio Shot AI",
+  "description": "An AI-powered application that transforms your regular photos into professional, studio-quality images. Upload a photo and let the Gemini-powered 'nano banana' model enhance it to look like it was taken with a high-end DSLR camera.",
+  "requestFramePermissions": []
+}
